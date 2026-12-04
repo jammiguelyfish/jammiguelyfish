@@ -56,12 +56,14 @@ RAG · ChromaDB · Qdrant · OpenAI & open-source LLMs (Ollama, Hugging Face) ·
 
 ---
 
-# What I've been working on
+# Experiences
 
-- **AI assistants & RAG** — meeting-assistant bot (translation, summarization, emailed notes), multimodal assistant for report creation, and RAG integrated into existing products
-- **AI image analysis** — multiple classification projects using transfer learning
-- **Full-stack SaaS** — compliance audit-workflow platform and a dental-services portal (scheduling, billing, AI assistant), deployed and managed in the cloud
-- **DevOps** — containerization, CI/CD and deployment; ran internal Generative AI trainings and OSS/tech benchmarking POCs
+- **AI agents/assistants & RAG** — meeting-assistant bot (translation, summarization, emailed notes), multimodal assistants, RAG integrated into existing products
+- **AI image analysis** — multiple image classification and object detection projects using transfer learning
+- **Full-stack SaaS** — compliance audit-workflow platform (creation, distribution, monitoring), dental-services portal (scheduling, billing, AI assistant), deployed and managed in the cloud
+- **APIs** - LLMs, REST APIs, third party integrations
+- **Security** - Encryption, RBAC, RLS, CVE scanning, LLM content safety and guardrails
+- **DevOps** — containerization, CI/CD, deployment, monitoring
 
 ---
 
