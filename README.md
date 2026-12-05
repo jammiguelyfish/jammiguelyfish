@@ -59,7 +59,7 @@ RAG · ChromaDB · Qdrant · OpenAI & open-source LLMs (Ollama, Hugging Face) ·
 # Experiences
 
 - **AI agents/assistants & RAG** — meeting-assistant bot (translation, summarization, emailed notes), multimodal assistants, RAG integrated into existing products
-- **AI image analysis** — multiple image classification and object detection projects using transfer learning
+- **AI image analysis** — multiple image classification, object detection
 - **Full-stack SaaS** — compliance audit-workflow platform (creation, distribution, monitoring), dental-services portal (scheduling, billing, AI assistant), deployed and managed in the cloud
 - **APIs** - LLMs, REST APIs, third party integrations
 - **Security** - Encryption, OAuth, RBAC, RLS, CVE scanning, LLM content safety and guardrails
