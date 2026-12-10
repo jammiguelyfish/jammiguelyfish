@@ -51,6 +51,8 @@ I build practical AI applications including **LLM + RAG systems, multimodal assi
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-FF91AC?logo=n8n&logoColor=black)
+![Dify](https://img.shields.io/badge/Dify-0033FF?logo=dify&logoColor=white)
 
 RAG · ChromaDB · Qdrant · OpenAI & open-source LLMs (Ollama, Hugging Face) · sentence-transformers · OpenCV · Keras / transfer learning (ResUNet, EfficientNet)
 
